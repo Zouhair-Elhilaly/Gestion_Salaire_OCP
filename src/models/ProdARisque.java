@@ -1,0 +1,17 @@
+package models;
+
+public class ProdARisque extends Producteur {
+
+    public ProdARisque(int id, String nom, int age, String dateEntree, int unite) {
+        super(id, nom, age, dateEntree, unite);
+    }
+
+    public ProdARisque(String nom, int age, String dateEntree, int unite) {
+        super(nom, age, dateEntree, unite);
+    }
+
+    @Override
+    public double calculerSalaire() {
+        return super.calculerSalaire() + 2000;
+    }
+}
